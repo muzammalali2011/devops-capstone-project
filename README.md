@@ -1,3 +1,5 @@
+![Build Status](https://github.com)
+
 # devops-capstone-project
 
 Customer Accounts microservice for the IBM DevOps Capstone Project
