@@ -1,4 +1,4 @@
-#devops-capstone-project
+# devops-capstone-project
 
 Customer Accounts microservice for the IBM DevOps Capstone Project
 
